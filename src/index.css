@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  /* font  */
+  --font-sans: iran;
+
+  /* color  */
+  --color-primary: #677e61;
+  --color-secondary: #73976A;
+  --color-accent: #BD4444;
+  --color-four: #F1DEC4;
+  --color-bgitem : #282525;
+}
+
+@font-face {
+  font-family: iran;
+  src: url("../src/Fonts/IRANSans.eot");
+  src: url("../src/Fonts/IRANSans.ttf");
+  src: url("../src/Fonts/IRANSans.woff");
+  src: url("../src/Fonts/IRANSans.woff2");
+}
+
+body {
+  background-color: rgb(9, 9, 9);
+  
+}
+
+
